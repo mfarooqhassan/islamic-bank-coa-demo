@@ -1,0 +1,134 @@
+Scenario,Entry,Date,Step,Account,Account Name,Debit,Credit,Statements,Why
+S01,1,2026-01-02,Buy the commodity,14110,Commodities Purchased for Murabaha,250000.00,,S1,The bank buys first and owns the goods before selling: no sale of what it does not own.
+S01,1,2026-01-02,Buy the commodity,11300,Balances with Banks,,250000.00,S1|S3,The bank buys first and owns the goods before selling: no sale of what it does not own.
+S01,2,2026-01-03,Sell to the customer on deferred payment,12100,Murabaha Receivables,275000.00,,S1,Receivable is the full price; the profit not yet earned sits in a contra account against it.
+S01,2,2026-01-03,Sell to the customer on deferred payment,14110,Commodities Purchased for Murabaha,,250000.00,S1,Receivable is the full price; the profit not yet earned sits in a contra account against it.
+S01,2,2026-01-03,Sell to the customer on deferred payment,12150,Deferred Profit on Murabaha,,25000.00,S1,Receivable is the full price; the profit not yet earned sits in a contra account against it.
+S01,3,2026-01-28,"Recognise profit, instalment 1",12150,Deferred Profit on Murabaha,8158.74,,S1,Profit is earned over time: deferred profit moves to income by the effective profit rate row.
+S01,3,2026-01-28,"Recognise profit, instalment 1",51100,Murabaha Profit Income,,8158.74,S2,Profit is earned over time: deferred profit moves to income by the effective profit rate row.
+S01,4,2026-02-28,"Recognise profit, instalment 2",12150,Deferred Profit on Murabaha,6630.08,,S1,Profit is earned over time: deferred profit moves to income by the effective profit rate row.
+S01,4,2026-02-28,"Recognise profit, instalment 2",51100,Murabaha Profit Income,,6630.08,S2,Profit is earned over time: deferred profit moves to income by the effective profit rate row.
+S01,5,2026-03-28,"Recognise profit, instalment 3",12150,Deferred Profit on Murabaha,5051.53,,S1,Profit is earned over time: deferred profit moves to income by the effective profit rate row.
+S01,5,2026-03-28,"Recognise profit, instalment 3",51100,Murabaha Profit Income,,5051.53,S2,Profit is earned over time: deferred profit moves to income by the effective profit rate row.
+S01,6,2026-04-28,"Recognise profit, instalment 4",12150,Deferred Profit on Murabaha,3421.46,,S1,Profit is earned over time: deferred profit moves to income by the effective profit rate row.
+S01,6,2026-04-28,"Recognise profit, instalment 4",51100,Murabaha Profit Income,,3421.46,S2,Profit is earned over time: deferred profit moves to income by the effective profit rate row.
+S01,7,2026-05-28,"Recognise profit, instalment 5",12150,Deferred Profit on Murabaha,1738.19,,S1,Profit is earned over time: deferred profit moves to income by the effective profit rate row.
+S01,7,2026-05-28,"Recognise profit, instalment 5",51100,Murabaha Profit Income,,1738.19,S2,Profit is earned over time: deferred profit moves to income by the effective profit rate row.
+S01,8,2026-02-03,Customer pays instalment 1,11300,Balances with Banks,55000.00,,S1|S3,Cash comes in and the receivable goes down by the whole instalment (cost part and profit part).
+S01,8,2026-02-03,Customer pays instalment 1,12100,Murabaha Receivables,,55000.00,S1,Cash comes in and the receivable goes down by the whole instalment (cost part and profit part).
+S01,9,2026-03-03,Customer pays instalment 2,11300,Balances with Banks,55000.00,,S1|S3,Cash comes in and the receivable goes down by the whole instalment (cost part and profit part).
+S01,9,2026-03-03,Customer pays instalment 2,12100,Murabaha Receivables,,55000.00,S1,Cash comes in and the receivable goes down by the whole instalment (cost part and profit part).
+S01,10,2026-04-03,Customer pays instalment 3,11300,Balances with Banks,55000.00,,S1|S3,Cash comes in and the receivable goes down by the whole instalment (cost part and profit part).
+S01,10,2026-04-03,Customer pays instalment 3,12100,Murabaha Receivables,,55000.00,S1,Cash comes in and the receivable goes down by the whole instalment (cost part and profit part).
+S01,11,2026-05-03,Customer pays instalment 4,11300,Balances with Banks,55000.00,,S1|S3,Cash comes in and the receivable goes down by the whole instalment (cost part and profit part).
+S01,11,2026-05-03,Customer pays instalment 4,12100,Murabaha Receivables,,55000.00,S1,Cash comes in and the receivable goes down by the whole instalment (cost part and profit part).
+S01,12,2026-06-03,Customer pays instalment 5,11300,Balances with Banks,55000.00,,S1|S3,Cash comes in and the receivable goes down by the whole instalment (cost part and profit part).
+S01,12,2026-06-03,Customer pays instalment 5,12100,Murabaha Receivables,,55000.00,S1,Cash comes in and the receivable goes down by the whole instalment (cost part and profit part).
+S02,13,2026-03-01,Buy the commodity,14110,Commodities Purchased for Murabaha,100000.00,,S1,Same pattern as contract A.
+S02,13,2026-03-01,Buy the commodity,11300,Balances with Banks,,100000.00,S1|S3,Same pattern as contract A.
+S02,14,2026-03-02,Sell on deferred payment,12100,Murabaha Receivables,110000.00,,S1,"Receivable at full price, deferred profit as contra."
+S02,14,2026-03-02,Sell on deferred payment,14110,Commodities Purchased for Murabaha,,100000.00,S1,"Receivable at full price, deferred profit as contra."
+S02,14,2026-03-02,Sell on deferred payment,12150,Deferred Profit on Murabaha,,10000.00,S1,"Receivable at full price, deferred profit as contra."
+S02,15,2026-03-28,"Recognise profit, instalment 1",12150,Deferred Profit on Murabaha,4921.23,,S1,Earned over time.
+S02,15,2026-03-28,"Recognise profit, instalment 1",51100,Murabaha Profit Income,,4921.23,S2,Earned over time.
+S02,16,2026-04-02,Customer pays instalment 1,11300,Balances with Banks,36666.67,,S1|S3,Receivable falls by the instalment.
+S02,16,2026-04-02,Customer pays instalment 1,12100,Murabaha Receivables,,36666.67,S1,Receivable falls by the instalment.
+S02,17,2026-04-28,"Recognise profit, instalment 2",12150,Deferred Profit on Murabaha,3358.96,,S1,Profit is recognised as the period passes.
+S02,17,2026-04-28,"Recognise profit, instalment 2",51100,Murabaha Profit Income,,3358.96,S2,Profit is recognised as the period passes.
+S02,18,2026-05-10,Instalment 2 unpaid: suspend its profit,51100,Murabaha Profit Income,3358.96,,S2,"Income that will probably not be collected is reversed into a suspense contra account, not kept as income."
+S02,18,2026-05-10,Instalment 2 unpaid: suspend its profit,12160,Suspended Profit on Non-Performing Murabaha,,3358.96,S1,"Income that will probably not be collected is reversed into a suspense contra account, not kept as income."
+S02,19,2026-05-31,Allowance for non-performing financing,64100,Impairment Charge on Financing,15000.00,,S2,A charge to expense builds a contra allowance against the receivable.
+S02,19,2026-05-31,Allowance for non-performing financing,12920,Allowance for Non-Performing Financing,,15000.00,S1,A charge to expense builds a contra allowance against the receivable.
+S02,20,2026-06-01,Delay charge received from the customer,11300,Balances with Banks,120.00,,S1|S3,"Money received, but not the bank's income: it must go to charity."
+S02,20,2026-06-01,Delay charge received from the customer,53910,Delay Charge Receipts for Charity,,120.00,S2|S6,"Money received, but not the bank's income: it must go to charity."
+S02,21,2026-06-01,Move the delay charge to the charity fund,53910,Delay Charge Receipts for Charity,120.00,,S2|S6,The bank takes no benefit: income is cleared into the charity fund.
+S02,21,2026-06-01,Move the delay charge to the charity fund,71220,Charity from Delay Charges,,120.00,S6,The bank takes no benefit: income is cleared into the charity fund.
+S02,22,2026-06-15,Pay out to charity,71220,Charity from Delay Charges,120.00,,S6,The fund is reduced when the money leaves.
+S02,22,2026-06-15,Pay out to charity,11300,Balances with Banks,,120.00,S1|S3,The fund is reduced when the money leaves.
+S03,23,2026-01-05,Buy the asset to lease,12210,Ijarah Muntahia Bittamleek Assets,120000.00,,S1,The bank owns the asset and bears its risk during the lease.
+S03,23,2026-01-05,Buy the asset to lease,11300,Balances with Banks,,120000.00,S1|S3,The bank owns the asset and bears its risk during the lease.
+S03,24,2026-02-05,"Rent received, month 1",11300,Balances with Banks,2500.00,,S1|S3,Rent is income because the bank carries the ownership risk.
+S03,24,2026-02-05,"Rent received, month 1",51200,Ijarah Rental Income,,2500.00,S2,Rent is income because the bank carries the ownership risk.
+S03,25,2026-02-28,"Depreciate the leased asset, month 1",62300,Depreciation Expense,2000.00,,S2,"The bank, as owner, depreciates the asset; the contra account keeps the cost visible."
+S03,25,2026-02-28,"Depreciate the leased asset, month 1",12250,Accumulated Depreciation on Ijarah Assets,,2000.00,S1,"The bank, as owner, depreciates the asset; the contra account keeps the cost visible."
+S03,26,2026-03-31,"Rent earned but unpaid, month 2",12260,Ijarah Rental Receivables,2500.00,,S1,Income is earned now; a receivable records what is owed.
+S03,26,2026-03-31,"Rent earned but unpaid, month 2",51200,Ijarah Rental Income,,2500.00,S2,Income is earned now; a receivable records what is owed.
+S03,27,2026-04-08,Customer pays month 2 rent,11300,Balances with Banks,2500.00,,S1|S3,The receivable is cleared.
+S03,27,2026-04-08,Customer pays month 2 rent,12260,Ijarah Rental Receivables,,2500.00,S1,The receivable is cleared.
+S04,28,2026-01-10,Bank funds its share,12610,Diminishing Musharakah - Retail,400000.00,,S1,The bank takes a share in the property.
+S04,28,2026-01-10,Bank funds its share,11300,Balances with Banks,,400000.00,S1|S3,The bank takes a share in the property.
+S04,29,2026-02-10,Customer's first payment,11300,Balances with Banks,8000.00,,S1|S3,"One payment, two meanings: rent for using the bank's share (income) and a purchase of part of that share (the bank's share shrinks)."
+S04,29,2026-02-10,Customer's first payment,51400,Diminishing Musharakah Profit Income,,3000.00,S2,"One payment, two meanings: rent for using the bank's share (income) and a purchase of part of that share (the bank's share shrinks)."
+S04,29,2026-02-10,Customer's first payment,12610,Diminishing Musharakah - Retail,,5000.00,S1,"One payment, two meanings: rent for using the bank's share (income) and a purchase of part of that share (the bank's share shrinks)."
+S05,30,2026-02-01,Costs of manufacture,12300,Istisna Work in Progress,300000.00,,S1,Work in progress collects the cost; part is owed to the supplier.
+S05,30,2026-02-01,Costs of manufacture,21230,Istisna Supplier Payables,,120000.00,S1,Work in progress collects the cost; part is owed to the supplier.
+S05,30,2026-02-01,Costs of manufacture,11300,Balances with Banks,,180000.00,S1|S3,Work in progress collects the cost; part is owed to the supplier.
+S05,31,2026-03-01,Deliver and invoice,12310,Istisna Receivables,360000.00,,S1,Work in progress becomes a receivable at the price; profit not yet earned goes to the contra.
+S05,31,2026-03-01,Deliver and invoice,12300,Istisna Work in Progress,,300000.00,S1,Work in progress becomes a receivable at the price; profit not yet earned goes to the contra.
+S05,31,2026-03-01,Deliver and invoice,12330,Deferred Profit on Istisna,,60000.00,S1,Work in progress becomes a receivable at the price; profit not yet earned goes to the contra.
+S05,32,2026-03-31,Recognise profit earned so far,12330,Deferred Profit on Istisna,20000.00,,S1,Profit moves from deferred to income.
+S05,32,2026-03-31,Recognise profit earned so far,51300,Istisna Profit Income,,20000.00,S2,Profit moves from deferred to income.
+S05,33,2026-04-05,"Customer pays 180,000",11300,Balances with Banks,180000.00,,S1|S3,Receivable reduced.
+S05,33,2026-04-05,"Customer pays 180,000",12310,Istisna Receivables,,180000.00,S1,Receivable reduced.
+S05,34,2026-04-10,Pay the supplier,21230,Istisna Supplier Payables,120000.00,,S1,The liability is settled.
+S05,34,2026-04-10,Pay the supplier,11300,Balances with Banks,,120000.00,S1|S3,The liability is settled.
+S06,35,2026-01-15,Pay for the goods in advance,12710,Salam Receivables - Agricultural,100000.00,,S1,Salam: full price paid now for goods delivered later.
+S06,35,2026-01-15,Pay for the goods in advance,11300,Balances with Banks,,100000.00,S1|S3,Salam: full price paid now for goods delivered later.
+S06,36,2026-05-15,Goods delivered,14120,Commodities Purchased for Salam,100000.00,,S1,The advance becomes stock.
+S06,36,2026-05-15,Goods delivered,12710,Salam Receivables - Agricultural,,100000.00,S1,The advance becomes stock.
+S06,37,2026-05-20,Sell the goods,11300,Balances with Banks,108000.00,,S1|S3,Stock leaves at cost; the difference is profit.
+S06,37,2026-05-20,Sell the goods,14120,Commodities Purchased for Salam,,100000.00,S1,Stock leaves at cost; the difference is profit.
+S06,37,2026-05-20,Sell the goods,51500,Salam Profit Income,,8000.00,S2,Stock leaves at cost; the difference is profit.
+S07,38,2026-01-02,Customer places the investment,11300,Balances with Banks,50000.00,,S1|S3,"A profit-sharing investment, not a deposit: it sits in class 3, outside liabilities."
+S07,38,2026-01-02,Customer places the investment,31140,Mudarabah Term Accounts - 12 Months,,50000.00,S1,"A profit-sharing investment, not a deposit: it sits in class 3, outside liabilities."
+S07,39,2026-01-31,Accrue the holder's profit share,61120,Return on Mudarabah Term Accounts,280.00,,S2,The holder's share is an expense to the bank; owed until paid.
+S07,39,2026-01-31,Accrue the holder's profit share,31210,Accrued Profit Payable to Investment Account Holders,,280.00,S1,The holder's share is an expense to the bank; owed until paid.
+S07,40,2026-01-31,Set aside to the profit equalisation reserve,61200,Transfer to Profit Equalisation Reserve,20.00,,S2,"Smoothing reserve, kept inside the investment accounts class."
+S07,40,2026-01-31,Set aside to the profit equalisation reserve,32100,Profit Equalisation Reserve,,20.00,S1,"Smoothing reserve, kept inside the investment accounts class."
+S07,41,2026-02-03,Pay the profit,31210,Accrued Profit Payable to Investment Account Holders,280.00,,S1,The accrued profit is paid out.
+S07,41,2026-02-03,Pay the profit,11300,Balances with Banks,,280.00,S1|S3,The accrued profit is paid out.
+S08,42,2026-01-02,Customer appoints the bank as agent,11300,Balances with Banks,200000.00,,S1|S3,Funds are invested as agent; they are an investment account.
+S08,42,2026-01-02,Customer appoints the bank as agent,31160,Wakalah Investment Accounts - Unrestricted,,200000.00,S1,Funds are invested as agent; they are an investment account.
+S08,43,2026-03-31,Allocate the return and take the agent fee,61130,Return on Wakalah Investment Accounts,3000.00,,S2,The bank shows the whole return as an expense and its fee as income (gross presentation: unverified).
+S08,43,2026-03-31,Allocate the return and take the agent fee,31210,Accrued Profit Payable to Investment Account Holders,,2500.00,S1,The bank shows the whole return as an expense and its fee as income (gross presentation: unverified).
+S08,43,2026-03-31,Allocate the return and take the agent fee,53400,Wakalah Fee Income,,500.00,S2,The bank shows the whole return as an expense and its fee as income (gross presentation: unverified).
+S08,44,2026-04-03,Pay the holder,31210,Accrued Profit Payable to Investment Account Holders,2500.00,,S1,Net return paid.
+S08,44,2026-04-03,Pay the holder,11300,Balances with Banks,,2500.00,S1|S3,Net return paid.
+S09,45,2026-01-10,Buy the Sukuk,15410,Sukuk at Amortised Cost,500000.00,,S1,An investment in an asset-backed certificate.
+S09,45,2026-01-10,Buy the Sukuk,11300,Balances with Banks,,500000.00,S1|S3,An investment in an asset-backed certificate.
+S09,46,2026-03-31,Accrue the quarter's profit,13120,Profit Receivable on Investments,6250.00,,S1,"Income earned, not yet received."
+S09,46,2026-03-31,Accrue the quarter's profit,52110,Government Sukuk Income,,6250.00,S2,"Income earned, not yet received."
+S09,47,2026-04-05,Receive the profit,11300,Balances with Banks,6250.00,,S1|S3,The receivable is settled.
+S09,47,2026-04-05,Receive the profit,13120,Profit Receivable on Investments,,6250.00,S1,The receivable is settled.
+S10,48,2026-02-01,Issue the Sukuk,11300,Balances with Banks,1000000.00,,S1|S3,Funding raised: a liability of the bank.
+S10,48,2026-02-01,Issue the Sukuk,22310,Sukuk Payable - Senior,,1000000.00,S1,Funding raised: a liability of the bank.
+S10,49,2026-05-01,Pay the quarter's return,61400,Return on Sukuk Issued,12500.00,,S2,Return to certificate holders is a cost of funds.
+S10,49,2026-05-01,Pay the quarter's return,11300,Balances with Banks,,12500.00,S1|S3,Return to certificate holders is a cost of funds.
+S11,50,2026-01-20,Lend to the staff member,12410,Qard Hasan - Staff,5000.00,,S1,An interest-free loan: no income account is touched.
+S11,50,2026-01-20,Lend to the staff member,11300,Balances with Banks,,5000.00,S1|S3,An interest-free loan: no income account is touched.
+S11,51,2026-02-20,Repayment received,11300,Balances with Banks,1000.00,,S1|S3,Only the principal comes back.
+S11,51,2026-02-20,Repayment received,12410,Qard Hasan - Staff,,1000.00,S1,Only the principal comes back.
+S12,52,2026-01-12,Letter of credit commission,11300,Balances with Banks,500.00,,S1|S3,A fee for a service already given: income now.
+S12,52,2026-01-12,Letter of credit commission,53120,Letter of Credit Commission,,500.00,S2,A fee for a service already given: income now.
+S12,53,2026-01-01,Annual fee received in advance,11300,Balances with Banks,1200.00,,S1|S3,Money received for service not yet given is a liability.
+S12,53,2026-01-01,Annual fee received in advance,23360,Unearned Fee Income,,1200.00,S1,Money received for service not yet given is a liability.
+S12,54,2026-01-31,Recognise one month,23360,Unearned Fee Income,100.00,,S1,One twelfth is earned.
+S12,54,2026-01-31,Recognise one month,53110,Account Maintenance Fees,,100.00,S2,One twelfth is earned.
+S13,55,2026-01-01,Issue shares,11300,Balances with Banks,10000000.00,,S1|S3,Owners put money in.
+S13,55,2026-01-01,Issue shares,41100,Paid-up Capital,,10000000.00,S1|S4,Owners put money in.
+S13,56,2026-12-31,Transfer to statutory reserve,42200,Retained Earnings,50000.00,,S1|S4,A move inside equity: retained earnings to reserve.
+S13,56,2026-12-31,Transfer to statutory reserve,42100,Statutory Reserve,,50000.00,S1|S4,A move inside equity: retained earnings to reserve.
+S13,57,2026-12-31,Propose a dividend,42200,Retained Earnings,200000.00,,S1|S4,Distribution approved but not yet paid.
+S13,57,2026-12-31,Propose a dividend,42410,Proposed Dividend,,200000.00,S1|S4,Distribution approved but not yet paid.
+S13,58,2026-12-31,Zakah due on the owners' behalf,42200,Retained Earnings,80000.00,,S1|S4,"Charged to equity, not to income, in this design (unverified)."
+S13,58,2026-12-31,Zakah due on the owners' behalf,23200,Zakah Payable,,80000.00,S1,"Charged to equity, not to income, in this design (unverified)."
+S13,59,2027-01-10,Pay the zakah,23200,Zakah Payable,80000.00,,S1,The liability is settled.
+S13,59,2027-01-10,Pay the zakah,11300,Balances with Banks,,80000.00,S1|S3,The liability is settled.
+S14,60,2026-01-08,Buy a computer,16140,Computer Equipment,6000.00,,S1,A fixed asset at cost.
+S14,60,2026-01-08,Buy a computer,11300,Balances with Banks,,6000.00,S1|S3,A fixed asset at cost.
+S14,61,2026-01-31,Depreciate one month,62300,Depreciation Expense,166.67,,S2,"Expense up, contra asset up."
+S14,61,2026-01-31,Depreciate one month,16153,Accumulated Depreciation on Computer Equipment,,166.67,S1,"Expense up, contra asset up."
+S14,62,2026-01-31,Accrue salaries,62110,Salaries and Wages,40000.00,,S2,"Cost incurred, not yet paid."
+S14,62,2026-01-31,Accrue salaries,21410,Accrued Salaries,,40000.00,S1,"Cost incurred, not yet paid."
+S14,63,2026-02-02,Pay salaries,21410,Accrued Salaries,40000.00,,S1,The accrual is settled.
+S14,63,2026-02-02,Pay salaries,11300,Balances with Banks,,40000.00,S1|S3,The accrual is settled.

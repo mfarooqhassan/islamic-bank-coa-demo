@@ -1,0 +1,84 @@
+Account Name,Parent Account,Account Number,Parent Account Number,Is Group,Account Type,Root Type,Account Currency,Shariah Tag,Statements,Contra
+Assets,,10000,,1,,Asset,USD,,,0
+Cash and Balances,Assets,11000,10000,1,,Asset,USD,,,0
+Balances with Banks,Cash and Balances,11300,11000,0,Bank,Asset,USD,Not Applicable,S1|S3,0
+Financing Assets,Assets,12000,10000,1,,Asset,USD,,,0
+Murabaha Receivables,Financing Assets,12100,12000,0,,Asset,USD,Compliant,S1,0
+Deferred Profit on Murabaha,Financing Assets,12150,12000,0,,Asset,USD,Compliant,S1,1
+Suspended Profit on Non-Performing Murabaha,Financing Assets,12160,12000,0,,Asset,USD,Compliant,S1,1
+Ijarah Muntahia Bittamleek Assets,Financing Assets,12210,12000,0,,Asset,USD,Compliant,S1,0
+Accumulated Depreciation on Ijarah Assets,Financing Assets,12250,12000,0,Accumulated Depreciation,Asset,USD,Compliant,S1,1
+Ijarah Rental Receivables,Financing Assets,12260,12000,0,,Asset,USD,Compliant,S1,0
+Istisna Work in Progress,Financing Assets,12300,12000,0,,Asset,USD,Compliant,S1,0
+Istisna Receivables,Financing Assets,12310,12000,0,,Asset,USD,Compliant,S1,0
+Deferred Profit on Istisna,Financing Assets,12330,12000,0,,Asset,USD,Compliant,S1,1
+Qard Hasan - Staff,Financing Assets,12410,12000,0,,Asset,USD,Compliant,S1,0
+Diminishing Musharakah Financing,Financing Assets,12600,12000,1,,Asset,USD,,,0
+Diminishing Musharakah - Retail,Diminishing Musharakah Financing,12610,12600,0,,Asset,USD,Compliant,S1,0
+Salam Financing,Financing Assets,12700,12000,1,,Asset,USD,,,0
+Salam Receivables - Agricultural,Salam Financing,12710,12700,0,,Asset,USD,Compliant,S1,0
+Allowance for Non-Performing Financing,Financing Assets,12920,12000,0,,Asset,USD,Compliant,S1,1
+Receivables,Assets,13000,10000,1,,Asset,USD,,,0
+Profit Receivable on Investments,Receivables,13120,13000,0,,Asset,USD,Compliant,S1,0
+Commodities,Assets,14000,10000,1,,Asset,USD,,,0
+Commodities Purchased for Murabaha,Commodities,14110,14000,0,Stock,Asset,USD,Compliant,S1,0
+Commodities Purchased for Salam,Commodities,14120,14000,0,Stock,Asset,USD,Compliant,S1,0
+Investments,Assets,15000,10000,1,,Asset,USD,,,0
+Sukuk Portfolio,Investments,15400,15000,1,,Asset,USD,,,0
+Sukuk at Amortised Cost,Sukuk Portfolio,15410,15400,0,,Asset,USD,Compliant,S1,0
+Fixed Assets,Assets,16000,10000,1,,Asset,USD,,,0
+Computer Equipment,Fixed Assets,16140,16000,0,Fixed Asset,Asset,USD,Not Applicable,S1,0
+Accumulated Depreciation on Computer Equipment,Fixed Assets,16153,16000,0,Accumulated Depreciation,Asset,USD,Not Applicable,S1,1
+Liabilities,,20000,,1,,Liability,USD,,,0
+Current Accounts and Payables,Liabilities,21000,20000,1,,Liability,USD,,,0
+Istisna Supplier Payables,Current Accounts and Payables,21230,21000,0,,Liability,USD,Not Applicable,S1,0
+Accrued Salaries,Current Accounts and Payables,21410,21000,0,,Liability,USD,Not Applicable,S1,0
+Due to Financial Institutions,Liabilities,22000,20000,1,,Liability,USD,,,0
+Sukuk Issued,Due to Financial Institutions,22300,22000,1,,Liability,USD,,,0
+Sukuk Payable - Senior,Sukuk Issued,22310,22300,0,,Liability,USD,Compliant,S1,0
+Provisions and Zakah,Liabilities,23000,20000,1,,Liability,USD,,,0
+Zakah Payable,Provisions and Zakah,23200,23000,0,,Liability,USD,Not Applicable,S1,0
+Unearned Fee Income,Provisions and Zakah,23360,23000,0,,Liability,USD,Not Applicable,S1,0
+Unrestricted Investment Accounts,,30000,,1,,Equity,USD,,,0
+Investment Account Holders,Unrestricted Investment Accounts,31000,30000,1,,Equity,USD,,,0
+Mudarabah Term Accounts - 12 Months,Investment Account Holders,31140,31000,0,,Equity,USD,Compliant,S1,0
+Wakalah Investment Accounts - Unrestricted,Investment Account Holders,31160,31000,0,,Equity,USD,Compliant,S1,0
+Profit Payable to Investment Account Holders,Unrestricted Investment Accounts,31200,30000,1,,Equity,USD,,,0
+Accrued Profit Payable to Investment Account Holders,Profit Payable to Investment Account Holders,31210,31200,0,,Equity,USD,Compliant,S1,0
+Investment Reserves,Unrestricted Investment Accounts,32000,30000,1,,Equity,USD,,,0
+Profit Equalisation Reserve,Investment Reserves,32100,32000,0,,Equity,USD,Compliant,S1,0
+Owners Equity,,40000,,1,,Equity,USD,,,0
+Share Capital,Owners Equity,41000,40000,1,,Equity,USD,,,0
+Paid-up Capital,Share Capital,41100,41000,0,Equity,Equity,USD,Not Applicable,S1|S4,0
+Reserves and Retained Earnings,Owners Equity,42000,40000,1,,Equity,USD,,,0
+Statutory Reserve,Reserves and Retained Earnings,42100,42000,0,Equity,Equity,USD,Not Applicable,S1|S4,0
+Retained Earnings,Reserves and Retained Earnings,42200,42000,0,Equity,Equity,USD,Not Applicable,S1|S4,0
+Proposed Dividend,Reserves and Retained Earnings,42410,42000,0,,Equity,USD,Not Applicable,S1|S4,0
+Income,,50000,,1,,Income,USD,,,0
+Income from Financing,Income,51000,50000,1,,Income,USD,,,0
+Murabaha Profit Income,Income from Financing,51100,51000,0,,Income,USD,Compliant,S2,0
+Ijarah Rental Income,Income from Financing,51200,51000,0,,Income,USD,Compliant,S2,0
+Istisna Profit Income,Income from Financing,51300,51000,0,,Income,USD,Compliant,S2,0
+Diminishing Musharakah Profit Income,Income from Financing,51400,51000,0,,Income,USD,Compliant,S2,0
+Salam Profit Income,Income from Financing,51500,51000,0,,Income,USD,Compliant,S2,0
+Income from Investments,Income,52000,50000,1,,Income,USD,,,0
+Government Sukuk Income,Income from Investments,52110,52000,0,,Income,USD,Compliant,S2,0
+Fees and Other Income,Income,53000,50000,1,,Income,USD,,,0
+Account Maintenance Fees,Fees and Other Income,53110,53000,0,,Income,USD,Compliant,S2,0
+Letter of Credit Commission,Fees and Other Income,53120,53000,0,,Income,USD,Compliant,S2,0
+Wakalah Fee Income,Fees and Other Income,53400,53000,0,,Income,USD,Compliant,S2,0
+Delay Charge Receipts for Charity,Fees and Other Income,53910,53000,0,,Income,USD,Non-Compliant Income,S2|S6,0
+Expenses,,60000,,1,,Expense,USD,,,0
+Return to Investment Account Holders,Expenses,61000,60000,1,,Expense,USD,,,0
+Return on Mudarabah Term Accounts,Return to Investment Account Holders,61120,61000,0,,Expense,USD,Compliant,S2,0
+Return on Wakalah Investment Accounts,Return to Investment Account Holders,61130,61000,0,,Expense,USD,Compliant,S2,0
+Transfer to Profit Equalisation Reserve,Return to Investment Account Holders,61200,61000,0,,Expense,USD,Compliant,S2,0
+Return on Sukuk Issued,Return to Investment Account Holders,61400,61000,0,,Expense,USD,Compliant,S2,0
+Operating Expenses,Expenses,62000,60000,1,,Expense,USD,,,0
+Salaries and Wages,Operating Expenses,62110,62000,0,,Expense,USD,Not Applicable,S2,0
+Depreciation Expense,Operating Expenses,62300,62000,0,Depreciation,Expense,USD,Not Applicable,S2,0
+Impairment,Expenses,64000,60000,1,,Expense,USD,,,0
+Impairment Charge on Financing,Impairment,64100,64000,0,,Expense,USD,Compliant,S2,0
+Funds and Memorandum,,70000,,1,,Liability,USD,,,0
+Zakah and Charity Fund,Funds and Memorandum,71000,70000,1,,Liability,USD,,,0
+Charity from Delay Charges,Zakah and Charity Fund,71220,71000,0,,Liability,USD,Not Applicable,S6,0

@@ -1,0 +1,52 @@
+Account,Account Name,Debit,Credit
+11300,Balances with Banks,9955336.67,
+12100,Murabaha Receivables,73333.33,
+12150,Deferred Profit on Murabaha,,1719.81
+12160,Suspended Profit on Non-Performing Murabaha,,3358.96
+12210,Ijarah Muntahia Bittamleek Assets,120000.00,
+12250,Accumulated Depreciation on Ijarah Assets,,2000.00
+12260,Ijarah Rental Receivables,,
+12300,Istisna Work in Progress,,
+12310,Istisna Receivables,180000.00,
+12330,Deferred Profit on Istisna,,40000.00
+12410,Qard Hasan - Staff,4000.00,
+12610,Diminishing Musharakah - Retail,395000.00,
+12710,Salam Receivables - Agricultural,,
+12920,Allowance for Non-Performing Financing,,15000.00
+13120,Profit Receivable on Investments,,
+14110,Commodities Purchased for Murabaha,,
+14120,Commodities Purchased for Salam,,
+15410,Sukuk at Amortised Cost,500000.00,
+16140,Computer Equipment,6000.00,
+16153,Accumulated Depreciation on Computer Equipment,,166.67
+21230,Istisna Supplier Payables,,
+21410,Accrued Salaries,,
+22310,Sukuk Payable - Senior,,1000000.00
+23200,Zakah Payable,,
+23360,Unearned Fee Income,,1100.00
+31140,Mudarabah Term Accounts - 12 Months,,50000.00
+31160,Wakalah Investment Accounts - Unrestricted,,200000.00
+31210,Accrued Profit Payable to Investment Account Holders,,
+32100,Profit Equalisation Reserve,,20.00
+41100,Paid-up Capital,,10000000.00
+42100,Statutory Reserve,,50000.00
+42200,Retained Earnings,330000.00,
+42410,Proposed Dividend,,200000.00
+51100,Murabaha Profit Income,,29921.23
+51200,Ijarah Rental Income,,5000.00
+51300,Istisna Profit Income,,20000.00
+51400,Diminishing Musharakah Profit Income,,3000.00
+51500,Salam Profit Income,,8000.00
+52110,Government Sukuk Income,,6250.00
+53110,Account Maintenance Fees,,100.00
+53120,Letter of Credit Commission,,500.00
+53400,Wakalah Fee Income,,500.00
+53910,Delay Charge Receipts for Charity,,
+61120,Return on Mudarabah Term Accounts,280.00,
+61130,Return on Wakalah Investment Accounts,3000.00,
+61200,Transfer to Profit Equalisation Reserve,20.00,
+61400,Return on Sukuk Issued,12500.00,
+62110,Salaries and Wages,40000.00,
+62300,Depreciation Expense,2166.67,
+64100,Impairment Charge on Financing,15000.00,
+71220,Charity from Delay Charges,,
